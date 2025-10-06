@@ -12,19 +12,28 @@ class Horse {
     mother: string;
     purses: number;
 
-    constructor(name: String, age: number, weight: number) {
+    constructor(
+        name: String,
+        age: number,
+        weight: number,
+        starts: number,
+        purses: number,
+        wins1: number,
+        wins2: number,
+        wins3: number
+    ) {
         this.name = name;
         this.age = age;
         this.weight = weight;
         this.jockeys = [];
         this.odds = [];
-        this.starts = 0;
-        this.wins1 = 0;
-        this.wins2 = 0;
-        this.wins3 = 0;
+        this.starts = starts;
+        this.wins1 = wins1;
+        this.wins2 = wins2;
+        this.wins3 = wins3;
         this.father = "";
         this.mother = "";
-        this.purses = 0;
+        this.purses = purses;
     }
 
     addJockey(newJockey: string) {
