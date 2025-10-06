@@ -1,4 +1,4 @@
-import Jockey from "../models/Jockey";
+import Jockey from "@/lib/models/jockey";
 
 class JockeysData {
     static jockeys: Jockey[] = [

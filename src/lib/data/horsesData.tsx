@@ -1,4 +1,4 @@
-import Horse from "../models/Horse";
+import Horse from "@/lib/models/horse";
 
 class HorsesData {
     static horses: Horse[] = [
