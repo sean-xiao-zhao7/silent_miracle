@@ -1,18 +1,11 @@
-// data
-import HorsesData from "@/lib/data/horsesData";
-import Horse from "@/lib/models/horse";
-
-// components
-import HorseListPreview from "@/lib/components/HorseListPreview";
+import HorseList from "@/lib/components/HorseList";
 
 export default function Home() {
     return (
-        <div>
-            <h1>Silent Miracle</h1>
-            <h2>Horse Racing Tracker</h2>
-            {HorsesData.horses.map((horse: Horse, index) => {
-                return <HorseListPreview horse={horse} key={index} />;
-            })}
+        <div className="padded-border-container">
+            <h1 className="center">Silent Miracle</h1>
+            <h2 className="center">Horse Racing Tracker</h2>
+            <HorseList />
         </div>
     );
 }
