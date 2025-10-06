@@ -22,3 +22,5 @@ class Jockey {
         this.purses = purses;
     }
 }
+
+export default Jockey;

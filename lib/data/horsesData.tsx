@@ -13,6 +13,6 @@ class HorsesData {
         new Horse("Mehlek", 5, 121, -1, -1, -1, -1, -1),
         new Horse("Mo Tourist", 5, 125, -1, -1, -1, -1, -1),
     ];
-
-    constructor() {}
 }
+
+export default HorsesData;
